@@ -1,0 +1,29 @@
+track_id,source,destination,capacity,status
+TR001,Mumbai Central,Delhi Junction,12,Active
+TR002,Mumbai Central,Chennai Egmore,11,Active
+TR003,Mumbai Central,Kolkata Terminus,8,Under Repair
+TR004,Mumbai Central,Bangalore City,11,Active
+TR005,Mumbai Central,Hyderabad Deccan,10,Active
+TR006,Mumbai Central,Ahmedabad Junction,10,Active
+TR007,Mumbai Central,Pune Junction,11,Active
+TR008,Delhi Junction,Chennai Egmore,12,Active
+TR009,Delhi Junction,Kolkata Terminus,10,Active
+TR010,Delhi Junction,Bangalore City,5,Under Repair
+TR011,Delhi Junction,Hyderabad Deccan,6,Under Repair
+TR012,Delhi Junction,Ahmedabad Junction,6,Active
+TR013,Delhi Junction,Pune Junction,8,Under Repair
+TR014,Chennai Egmore,Kolkata Terminus,9,Active
+TR015,Chennai Egmore,Bangalore City,11,Active
+TR016,Chennai Egmore,Hyderabad Deccan,9,Under Repair
+TR017,Chennai Egmore,Ahmedabad Junction,8,Under Repair
+TR018,Chennai Egmore,Pune Junction,8,Active
+TR019,Kolkata Terminus,Bangalore City,11,Active
+TR020,Kolkata Terminus,Hyderabad Deccan,12,Active
+TR021,Kolkata Terminus,Ahmedabad Junction,9,Active
+TR022,Kolkata Terminus,Pune Junction,5,Active
+TR023,Bangalore City,Hyderabad Deccan,4,Active
+TR024,Bangalore City,Ahmedabad Junction,7,Active
+TR025,Bangalore City,Pune Junction,6,Active
+TR026,Hyderabad Deccan,Ahmedabad Junction,6,Under Repair
+TR027,Hyderabad Deccan,Pune Junction,5,Active
+TR028,Ahmedabad Junction,Pune Junction,11,Active

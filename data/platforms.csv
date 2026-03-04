@@ -1,0 +1,9 @@
+platform_id,station,max_length_m,availability,capacity
+P01,Hyderabad Deccan,300,Under Maintenance,3
+P02,Chennai Egmore,250,Available,6
+P03,Chennai Egmore,250,Available,6
+P04,Ahmedabad Junction,300,Under Maintenance,6
+P05,Ahmedabad Junction,200,Available,6
+P06,Ahmedabad Junction,200,Under Maintenance,6
+P07,Pune Junction,200,Available,5
+P08,Ahmedabad Junction,400,Under Maintenance,8
